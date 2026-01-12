@@ -1,0 +1,87 @@
+<!doctype html>
+<html class="no-js" lang="sk">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AGRO Hartmann | Stavomontáž</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    .gallery-item {
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+    .gallery-item:hover {
+      transform: scale(1.02);
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      display: block;
+    }
+    .back-btn {
+      display: inline-block;
+      margin-bottom: 2rem;
+      color: var(--header-bg);
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .back-btn i {
+      margin-right: 8px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <div class="logo">
+        <a href="index.html">
+          <img src="img/logo.png" alt="STAVOMONTÁŽ">
+          <span class="logo-text">Stavomontáž s.r.o.</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <a href="index.html#references" class="back-btn"><i class="fas fa-arrow-left"></i> Späť na referencie</a>
+      <h1>AGRO Hartmann</h1>
+      <p>Montáž novej oceľovej konštrukcie s pomocou dvoch teleskopických plošín a manipulátora.Na vyzdvihnutie troch najťažších väzníkov bola nutná spolupráca s autožeriavom.</p>
+
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="img/Agro Hartmann/img1.jpg" alt="AGRO Hartmann 1"></div>
+        <div class="gallery-item"><img src="img/Agro Hartmann/img2.jpg" alt="AGRO Hartmann 2"></div>
+        <div class="gallery-item"><img src="img/Agro Hartmann/img3.jpg" alt="AGRO Hartmann 3"></div>
+        <div class="gallery-item"><img src="img/Agro Hartmann/img4.jpg" alt="AGRO Hartmann 4"></div>
+        <div class="gallery-item"><img src="img/Agro Hartmann/img5.jpg" alt="AGRO Hartmann 5"></div>
+        <div class="gallery-item"><img src="img/Agro Hartmann/img6.jpg" alt="AGRO Hartmann 6"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Stavomontáž s. r. o. Všetky práva vyhradené.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>
